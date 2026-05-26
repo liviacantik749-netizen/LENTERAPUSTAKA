@@ -1,0 +1,311 @@
+:root {
+    --dark-brown: #2c1a0e;
+    --gold: #c8972a;
+    --light-bg: #faf8f4;
+}
+
+.favorit-page {
+    padding: 30px 0 60px;
+    min-height: 100vh;
+    background: var(--light-bg);
+}
+
+.favorit-breadcrumb {
+    font-size: 0.78rem;
+    color: #aaa;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 0 40px;
+    margin-bottom: 0;
+}
+
+.favorit-container {
+    background: #f0ede8;
+    border-radius: 12px;
+    margin: 16px 40px;
+    padding: 32px 36px;
+}
+
+.favorit-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--dark-brown);
+    margin-bottom: 20px;
+}
+
+.favorit-search-wrap {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    margin-bottom: 32px;
+}
+
+.favorit-search {
+    padding: 10px 40px 10px 16px;
+    border-radius: 8px;
+    border: none;
+    background: #ddd8e0;
+    font-family: 'Lato', sans-serif;
+    font-size: 0.9rem;
+    color: #333;
+    outline: none;
+    width: 260px;
+    transition: box-shadow 0.2s;
+}
+.favorit-search:focus { box-shadow: 0 0 0 2px var(--dark-brown); }
+
+.favorit-search-icon {
+    position: absolute;
+    right: 12px;
+    font-size: 1rem;
+    color: #888;
+    pointer-events: none;
+}
+
+.favorit-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.favorit-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    transition: transform 0.2s, box-shadow 0.2s, opacity 0.3s ease;
+    width: calc(33.333% - 14px);
+}
+
+.favorit-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+
+.favorit-cover-wrap {
+    width: 80px;
+    height: 110px;
+    border-radius: 8px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.favorit-cover-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.favorit-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.favorit-judul {
+    font-family: 'Playfair Display', serif;
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: var(--dark-brown);
+    margin: 0;
+    line-height: 1.3;
+}
+
+.favorit-penulis {
+    font-size: 0.8rem;
+    color: #888;
+    margin: 0;
+}
+
+.favorit-bintang span { color: #f0a500; font-size: 0.85rem; }
+.favorit-bintang .bintang-kosong { color: #ddd; }
+
+.favorit-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 6px;
+}
+
+.btn-favorit-detail {
+    padding: 5px 16px;
+    background: var(--dark-brown);
+    color: #fff;
+    border-radius: 999px;
+    font-family: 'Lato', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+.btn-favorit-detail:hover { background: var(--gold); }
+
+.btn-favorit-hapus {
+    padding: 5px 16px;
+    background: var(--dark-brown);
+    color: #fff;
+    border: none;
+    border-radius: 999px;
+    font-family: 'Lato', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.btn-favorit-hapus:hover { background: #c0392b; }
+
+/* ===== HAPUS OVERLAY ===== */
+.hapus-overlay {
+    position: fixed;
+    inset: 0;
+    background: var(--light-bg);
+    z-index: 998;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 30px 40px;
+}
+
+.hapus-page {
+    width: 100%;
+    max-width: 960px;
+}
+
+.hapus-breadcrumb {
+    font-size: 0.78rem;
+    color: #aaa;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.hapus-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--dark-brown);
+    text-decoration: none;
+    margin-bottom: 40px;
+    transition: gap 0.2s;
+}
+.hapus-back:hover { gap: 16px; }
+
+.hapus-card {
+    background: #d8d4dc;
+    border-radius: 20px;
+    padding: 60px 40px;
+    max-width: 480px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 36px;
+    text-align: center;
+}
+
+.hapus-pertanyaan {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--dark-brown);
+    line-height: 1.6;
+    margin: 0;
+}
+
+.hapus-actions {
+    display: flex;
+    gap: 40px;
+}
+
+.btn-hapus-iya,
+.btn-hapus-tidak {
+    padding: 10px 40px;
+    border-radius: 999px;
+    border: none;
+    background: #f0eef4;
+    color: var(--dark-brown);
+    font-family: 'Lato', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+.btn-hapus-iya:hover {
+    background: #c0392b;
+    color: #fff;
+    transform: translateY(-2px);
+}
+.btn-hapus-tidak:hover {
+    background: var(--dark-brown);
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/* ===== POPUP BERHASIL HAPUS ===== */
+.popup-hapus-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.3);
+    z-index: 999;
+    align-items: center;
+    justify-content: center;
+}
+
+.popup-hapus-box {
+    background: #fff;
+    border-radius: 16px;
+    padding: 32px 48px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.15);
+    animation: fadeUp 0.3s ease;
+}
+
+.popup-hapus-msg {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--dark-brown);
+    margin: 0;
+}
+
+.btn-popup-hapus-ok {
+    padding: 9px 28px;
+    background: var(--dark-brown);
+    color: #fff;
+    border: none;
+    border-radius: 999px;
+    font-family: 'Lato', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+    flex-shrink: 0;
+}
+.btn-popup-hapus-ok:hover { background: var(--gold); }
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 900px) {
+    .favorit-container { margin: 16px 16px; padding: 20px; }
+    .favorit-grid { grid-template-columns: repeat(2, 1fr); }
+    .hapus-overlay { padding: 20px; }
+    .popup-hapus-box { flex-direction: column; gap: 16px; padding: 24px; }
+}
+
+@media (max-width: 600px) {
+    .favorit-grid { grid-template-columns: 1fr; }
+}

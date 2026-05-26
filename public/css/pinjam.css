@@ -1,0 +1,146 @@
+:root {
+    --dark-brown: #2c1a0e;
+    --gold: #c8972a;
+    --light-bg: #faf8f4;
+}
+
+.pinjam-page {
+    padding: 30px 60px 60px;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.pinjam-breadcrumb {
+    font-size: 0.78rem;
+    color: #aaa;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+    text-transform: uppercase;
+}
+
+.pinjam-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--dark-brown);
+    text-decoration: none;
+    margin-bottom: 32px;
+    transition: gap 0.2s;
+}
+.pinjam-back:hover { gap: 16px; }
+
+.pinjam-wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+.pinjam-card {
+    background: #ddd8e0;
+    border-radius: 20px;
+    padding: 40px 44px;
+    width: 100%;
+    max-width: 480px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+}
+
+.pinjam-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: var(--dark-brown);
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.pinjam-alert {
+    background: #d4edda;
+    color: #155724;
+    padding: 10px 16px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    text-align: center;
+}
+
+.pinjam-field {
+    margin-bottom: 18px;
+}
+
+.pinjam-field label {
+    display: block;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--dark-brown);
+    margin-bottom: 6px;
+    font-family: 'Lato', sans-serif;
+}
+
+.pinjam-input-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.pinjam-input-wrap input {
+    width: 100%;
+    padding: 10px 40px 10px 14px;
+    border: none;
+    border-radius: 8px;
+    background: #eceaf0;
+    font-family: 'Lato', sans-serif;
+    font-size: 0.9rem;
+    color: #333;
+    outline: none;
+    transition: box-shadow 0.2s;
+}
+
+.pinjam-input-wrap input:focus {
+    box-shadow: 0 0 0 2px var(--dark-brown);
+}
+
+.pinjam-icon {
+    position: absolute;
+    right: 12px;
+    font-size: 1rem;
+    color: #888;
+    pointer-events: none;
+}
+
+.pinjam-error {
+    font-size: 0.78rem;
+    color: #c0392b;
+    margin-top: 4px;
+}
+
+.pinjam-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 24px;
+}
+
+.btn-selesai {
+    padding: 10px 32px;
+    background: #f0eef4;
+    color: var(--dark-brown);
+    border: none;
+    border-radius: 8px;
+    font-family: 'Lato', sans-serif;
+    font-size: 0.88rem;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+.btn-selesai:hover {
+    background: var(--dark-brown);
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+    .pinjam-page { padding: 20px; }
+    .pinjam-card { padding: 28px 20px; }
+}

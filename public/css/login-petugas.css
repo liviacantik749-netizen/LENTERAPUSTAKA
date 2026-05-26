@@ -1,0 +1,213 @@
+/* public/css/login.css */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Lato', sans-serif;
+    background: #f7f3ef;
+
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* WRAPPER */
+
+.wrapper{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* CARD */
+
+.card{
+    width: 1050px;
+    height: 620px;
+
+    background: #f8f4f1;
+
+    border-radius: 28px;
+
+    display: flex;
+
+    overflow: hidden;
+
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+}
+
+
+/* LEFT */
+
+.card__left{
+    width: 42%;
+    background: #4b1717;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+}
+
+.book-illustration{
+    width: 250px;
+}
+
+.book-svg{
+    width: 100%;
+}
+
+
+/* RIGHT */
+
+.card__right{
+    width: 58%;
+
+    background: #b8aea5;
+
+    padding: 70px 65px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+/* TITLE */
+
+.form-title{
+    font-family: 'Playfair Display', serif;
+
+    font-size: 70px;
+    color: white;
+
+    text-align: center;
+
+    margin-bottom: 45px;
+}
+
+
+/* INPUT */
+
+.input-group{
+    width: 100%;
+    height: 60px;
+
+    border-bottom: 2px solid rgba(255,255,255,0.4);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 35px;
+}
+
+.input-group input{
+    width: 100%;
+    height: 100%;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    font-size: 22px;
+    color: white;
+
+    font-family: 'Lato', sans-serif;
+}
+
+.input-group input::placeholder{
+    color: rgba(255,255,255,0.8);
+}
+
+
+/* ICON */
+
+.input-icon{
+    width: 24px;
+    height: 24px;
+
+    color: #2c2c2c;
+}
+
+.input-icon svg{
+    width: 100%;
+    height: 100%;
+}
+
+
+/* BUTTON */
+
+.btn-regis{
+    width: 100%;
+    height: 65px;
+
+    border: none;
+    border-radius: 16px;
+
+    background: #4b1717;
+    color: white;
+
+    font-size: 24px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    margin-top: 15px;
+
+    transition: 0.3s;
+}
+
+.btn-regis:hover{
+    background: #612020;
+    transform: scale(1.01);
+}
+
+
+/* FORGOT */
+
+.forgot-link{
+    text-align: center;
+    margin-top: 25px;
+}
+
+.forgot-link a{
+    text-decoration: none;
+
+    color: white;
+
+    font-size: 18px;
+}
+
+
+/* ERROR */
+
+.alert-error{
+    background: #ffe3e3;
+
+    color: #c40000;
+
+    padding: 14px;
+
+    border-radius: 12px;
+
+    margin-bottom: 25px;
+
+    font-size: 15px;
+}
+
+.alert-error ul{
+    list-style: none;
+}

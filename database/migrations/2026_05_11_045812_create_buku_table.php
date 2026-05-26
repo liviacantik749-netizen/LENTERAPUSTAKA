@@ -1,0 +1,27 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration {
+    public function up(): void {
+        Schema::create('buku', function (Blueprint $table) {
+            $table->id();
+            $table->string('judul');
+            $table->string('penulis');
+            $table->integer('tahun');
+            $table->string('genre');
+            $table->string('genre_slug');
+            $table->string('color')->default('#cccccc');
+            $table->string('cover')->nullable();
+            $table->text('sinopsis')->nullable();
+            $table->enum('status', ['Tersedia', 'Dipinjam'])->default('Tersedia');
+            $table->timestamps();
+        });
+    }
+
+    public function down(): void {
+        Schema::dropIfExists('buku');
+    }
+};

@@ -1,0 +1,22 @@
+.badge-aktif {
+    padding: 6px 14px;
+    background: #3aaa5a;
+    color: #fff;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.btn-setuju {
+    padding: 7px 18px;
+    background: #3b2314;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-setuju:hover { background: #2a1a0e; }

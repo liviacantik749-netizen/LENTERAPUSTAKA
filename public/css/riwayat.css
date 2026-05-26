@@ -1,0 +1,425 @@
+:root {
+    --dark-brown: #2c1a0e;
+    --gold: #c8972a;
+    --light-bg: #faf8f4;
+}
+
+.riwayat-page {
+    padding: 30px 0 60px;
+    min-height: 100vh;
+    background: var(--light-bg);
+}
+
+.riwayat-breadcrumb {
+    font-size: 0.78rem;
+    color: #aaa;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 0 40px;
+    margin-bottom: 0;
+}
+
+.riwayat-container {
+    background: #f0ede8;
+    border-radius: 12px;
+    margin: 16px 40px;
+    padding: 32px 36px;
+}
+
+.riwayat-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--dark-brown);
+    margin-bottom: 20px;
+}
+
+/* Search */
+.riwayat-search-wrap {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.riwayat-search {
+    padding: 10px 40px 10px 16px;
+    border-radius: 8px;
+    border: none;
+    background: #ddd8e0;
+    font-family: 'Lato', sans-serif;
+    font-size: 0.9rem;
+    color: #333;
+    outline: none;
+    width: 260px;
+    transition: box-shadow 0.2s;
+}
+.riwayat-search:focus { box-shadow: 0 0 0 2px var(--dark-brown); }
+
+.riwayat-search-icon {
+    position: absolute;
+    right: 12px;
+    font-size: 1rem;
+    color: #888;
+    pointer-events: none;
+}
+
+/* Wrapper */
+.riwayat-wrapper {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+}
+
+.riwayat-list {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* Card */
+.riwayat-card {
+    background: #ddd8e4;
+    border-radius: 12px;
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.riwayat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+}
+
+.riwayat-cover {
+    width: 80px;
+    height: 110px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.riwayat-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 2px 3px 10px rgba(0,0,0,0.15);
+}
+
+.riwayat-info { flex: 1; }
+
+.riwayat-judul {
+    font-family: 'Playfair Display', serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--dark-brown);
+    margin: 0 0 4px;
+}
+
+.riwayat-penulis {
+    font-size: 0.82rem;
+    color: #666;
+    margin: 0;
+}
+
+.riwayat-tanggal {
+    font-size: 0.85rem;
+    color: #555;
+    font-family: 'Lato', sans-serif;
+    flex-shrink: 0;
+    min-width: 120px;
+    text-align: center;
+}
+
+.riwayat-status { flex-shrink: 0; }
+
+/* Status Badge */
+.status-badge {
+    padding: 8px 24px;
+    border-radius: 999px;
+    font-family: 'Lato', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    display: inline-block;
+    min-width: 100px;
+    text-align: center;
+    cursor: pointer;
+    transition: opacity 0.2s, transform 0.2s;
+}
+.status-badge:hover { opacity: 0.85; transform: scale(1.05); }
+
+.status-dipinjam  { background: #f0c040; color: #5a3a00; }
+.status-selesai   { background: #40c070; color: #fff; }
+.status-terlambat { background: #e04040; color: #fff; }
+
+/* Panel Detail */
+.detail-panel {
+    width: 280px;
+    flex-shrink: 0;
+    background: var(--dark-brown);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    animation: fadeUp 0.3s ease;
+}
+
+.detail-panel-title {
+    background: var(--dark-brown);
+    color: #fff;
+    font-family: 'Playfair Display', serif;
+    font-size: 0.88rem;
+    font-weight: 700;
+    text-align: center;
+    padding: 14px 16px;
+    letter-spacing: 0.5px;
+}
+
+.detail-panel-body {
+    background: #d4d0cc;
+    padding: 16px 18px;
+}
+
+.detail-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.detail-table td {
+    font-size: 0.82rem;
+    color: #1a1a1a;
+    padding: 4px 0;
+    font-family: 'Lato', sans-serif;
+    vertical-align: top;
+}
+
+.detail-table td:first-child {
+    width: 140px;
+    white-space: nowrap;
+}
+
+.btn-kembalikan {
+    display: block;
+    width: calc(100% - 32px);
+    margin: 16px auto;
+    padding: 12px;
+    background: var(--dark-brown);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-family: 'Lato', sans-serif;
+    font-size: 0.88rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+    text-align: center;
+}
+.btn-kembalikan:hover { background: var(--gold); }
+
+.btn-pinjam-lagi {
+    display: block;
+    width: calc(100% - 32px);
+    margin: 16px auto;
+    padding: 12px;
+    background: var(--dark-brown);
+    color: #fff;
+    border-radius: 8px;
+    font-family: 'Lato', sans-serif;
+    font-size: 0.88rem;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+.btn-pinjam-lagi:hover { background: var(--gold); }
+
+/* Modal Kembalikan */
+.modal-kembalikan {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    z-index: 999;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-kembalikan-box {
+    background: #fff;
+    border-radius: 16px;
+    width: 100%;
+    max-width: 520px;
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    animation: fadeUp 0.3s ease;
+}
+
+.modal-kembalikan-header {
+    background: var(--dark-brown);
+    color: #fff;
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.modal-kembalikan-header h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    font-weight: 800;
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+.modal-close {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 1.1rem;
+    cursor: pointer;
+    padding: 0;
+    transition: opacity 0.2s;
+}
+.modal-close:hover { opacity: 0.7; }
+
+.modal-kembalikan-body {
+    padding: 24px 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.modal-buku-info {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.modal-cover-img {
+    width: 70px;
+    height: 95px;
+    object-fit: cover;
+    border-radius: 6px;
+    box-shadow: 2px 3px 10px rgba(0,0,0,0.15);
+    flex-shrink: 0;
+}
+
+.modal-buku-judul {
+    font-family: 'Playfair Display', serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--dark-brown);
+    margin: 0 0 4px;
+    text-decoration: underline;
+}
+
+.modal-buku-penulis {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--dark-brown);
+    margin: 0;
+}
+
+.modal-detail-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.modal-detail-table td {
+    font-size: 0.85rem;
+    color: #333;
+    padding: 4px 0;
+    font-family: 'Lato', sans-serif;
+    vertical-align: top;
+}
+
+.modal-detail-table td:first-child {
+    width: 160px;
+    white-space: nowrap;
+}
+
+.modal-pertanyaan {
+    font-family: 'Playfair Display', serif;
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: var(--dark-brown);
+    text-align: center;
+    margin: 0;
+}
+
+.modal-kembalikan-actions {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+}
+
+.btn-modal-batal,
+.btn-modal-ya {
+    padding: 10px 36px;
+    border-radius: 8px;
+    border: none;
+    font-family: 'Lato', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.btn-modal-batal { background: var(--dark-brown); color: #fff; }
+.btn-modal-batal:hover { background: #555; }
+.btn-modal-ya { background: var(--dark-brown); color: #fff; }
+.btn-modal-ya:hover { background: var(--gold); transform: translateY(-2px); }
+
+/* Popup berhasil */
+.popup-kembali {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    background: var(--dark-brown);
+    color: #fff;
+    padding: 16px 32px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    opacity: 0;
+    transition: all 0.3s ease;
+    z-index: 1000;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+.popup-kembali.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+.popup-kembali p { margin: 0; font-family: 'Playfair Display', serif; font-size: 0.95rem; font-weight: 700; }
+.popup-kembali button {
+    background: #fff;
+    color: var(--dark-brown);
+    border: none;
+    border-radius: 999px;
+    padding: 6px 20px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+.popup-kembali button:hover { background: var(--gold); color: #fff; }
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 900px) {
+    .riwayat-container { margin: 16px 16px; padding: 20px; }
+    .riwayat-wrapper { flex-direction: column; }
+    .detail-panel { width: 100%; }
+    .riwayat-card { flex-wrap: wrap; }
+    .riwayat-tanggal { min-width: auto; }
+}
+
+.riwayat-kosong {
+    text-align: center;
+    padding: 40px;
+    color: #888;
+    font-family: 'Lato', sans-serif;
+    font-size: 0.95rem;
+}

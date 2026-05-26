@@ -1,0 +1,133 @@
+/* ===== ULASAN PAGE ===== */
+.ulasan-page {
+    padding: 30px 60px 60px;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.ulasan-breadcrumb {
+    font-size: 0.78rem;
+    color: #aaa;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+    text-transform: uppercase;
+}
+
+.ulasan-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--dark-brown);
+    text-decoration: none;
+    margin-bottom: 32px;
+    transition: gap 0.2s;
+}
+.ulasan-back:hover { gap: 16px; }
+
+.ulasan-main-card {
+    display: flex;
+    gap: 0;
+    align-items: stretch;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.10);
+}
+
+/* Cover kiri */
+.ulasan-cover-wrap {
+    width: 260px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 24px;
+    border-radius: 16px 0 0 16px;
+}
+
+.ulasan-cover-img {
+    width: 190px;
+    height: 275px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 4px 6px 20px rgba(0,0,0,0.3);
+}
+
+/* List ulasan kanan */
+.ulasan-list-wrap {
+    flex: 1;
+    background: #d8d4dc;
+    padding: 24px 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    border-radius: 0 16px 16px 0;
+    overflow-y: auto;
+    max-height: 580px;
+}
+
+/* Card ulasan */
+.ulasan-card {
+    background: #eae8ee;
+    border-radius: 12px;
+    padding: 16px 18px;
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.ulasan-card.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.ulasan-card-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.ulasan-card-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.ulasan-card-nama {
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--dark-brown);
+    margin: 0 0 3px;
+    font-family: 'Playfair Display', serif;
+}
+
+.ulasan-card-bintang span { color: #f0a500; font-size: 0.9rem; }
+.ulasan-card-bintang .bintang-kosong { color: #ccc; }
+
+.ulasan-card-teks {
+    font-size: 0.85rem;
+    color: #333;
+    line-height: 1.65;
+    margin: 0;
+}
+
+@media (max-width: 900px) {
+    .ulasan-page { padding: 20px; }
+    .ulasan-main-card { flex-direction: column; }
+    .ulasan-cover-wrap {
+        width: 100%;
+        border-radius: 16px 16px 0 0;
+        padding: 24px;
+    }
+    .ulasan-cover-img { width: 150px; height: 220px; }
+    .ulasan-list-wrap {
+        border-radius: 0 0 16px 16px;
+        max-height: none;
+        padding: 20px;
+    }
+}

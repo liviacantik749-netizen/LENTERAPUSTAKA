@@ -1,0 +1,192 @@
+.akun-page {
+    min-height: 100vh;
+    background: #f5f0eb;
+    padding: 30px 20px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.akun-breadcrumb {
+    color: #3b6e8f;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.akun-container {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.akun-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #3b2314;
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.akun-avatar {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: #c8972a;
+    color: #fff;
+    font-size: 30px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.akun-nama {
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+    margin: 0 0 4px;
+}
+
+.akun-email {
+    font-size: 13px;
+    color: #c8b89a;
+    margin: 0;
+}
+
+.akun-card {
+    background: #ede8e0;
+    border-radius: 16px;
+    padding: 24px;
+    border: 2px solid #c8b89a;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.akun-card-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0;
+}
+
+.akun-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    color: #333;
+}
+
+.akun-table tr td {
+    padding: 8px 0;
+}
+
+.akun-table tr td:first-child {
+    width: 120px;
+    color: #888;
+}
+
+.akun-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.akun-form-group label {
+    font-size: 13px;
+    color: #555;
+    font-weight: 600;
+}
+
+.akun-input {
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1px solid #c8b89a;
+    background: #f5f0eb;
+    font-size: 14px;
+    color: #333;
+    outline: none;
+}
+
+.btn-edit-akun {
+    padding: 10px 24px;
+    background: #3b2314;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+.btn-edit-akun:hover { background: #2a1a0e; }
+
+.btn-simpan-akun {
+    padding: 10px 24px;
+    background: #3b2314;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+.btn-simpan-akun:hover { background: #2a1a0e; }
+
+.akun-success {
+    color: #3aaa5a;
+    font-size: 13px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.akun-error {
+    color: #e03030;
+    font-size: 13px;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Popup Edit */
+.popup-edit-box {
+    background: #ede8e0;
+    border-radius: 16px;
+    padding: 30px;
+    width: 100%;
+    max-width: 460px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.popup-edit-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0;
+}
+
+.popup-edit-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 8px;
+}
+
+.btn-batal-edit {
+    flex: 1;
+    padding: 10px;
+    background: #c8c0b4;
+    color: #555;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
